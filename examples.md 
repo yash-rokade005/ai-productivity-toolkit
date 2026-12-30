@@ -1,0 +1,34 @@
+
+# AI Productivity Toolkit - Practical Examples
+
+## 1. Email Writing
+
+Prompt:
+Write a professional email requesting an internship.
+
+## 2. Text Summarization
+
+Prompt:
+Summarize the following paragraph in 3 simple sentences.
+
+## 3. JSON Generation
+
+Prompt:
+Convert student details into JSON format.
+
+Expected format:
+{
+  "name": "Yash",
+  "course": "BSc Computer Science",
+  "skill": "Python"
+}
+
+## 4. Resume Improvement
+
+Prompt:
+Improve my resume summary using professional English.
+
+## 5. AI Coding
+
+Prompt:
+Explain this Python code and identify possible errors.
