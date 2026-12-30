@@ -1,0 +1,39 @@
+
+# Prompt Engineering Examples
+
+## 1. Zero-Shot Prompting
+
+Prompt:
+Explain Artificial Intelligence in simple English.
+
+## 2. Few-Shot Prompting
+
+Prompt:
+Example 1:
+Input: Happy
+Output: Positive
+
+Example 2:
+Input: Sad
+Output: Negative
+
+Now classify:
+Input: Excited
+
+## 3. Role-Based Prompting
+
+Prompt:
+Act as a professional career advisor.
+Suggest beginner-friendly career skills for a computer science student.
+
+## 4. Context-Based Prompting
+
+Prompt:
+I am a beginner learning Python.
+Explain Python functions with simple examples.
+
+## 5. Clear Instructions
+
+Prompt:
+Write a professional email requesting an internship opportunity.
+Use simple English and a polite tone.
